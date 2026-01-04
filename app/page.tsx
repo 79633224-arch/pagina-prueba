@@ -23,7 +23,7 @@ export default function Home() {
           </h2>
           <p className="text-black/90">
             Si te gusta el contenido de tecnología, programación y buenas ideas,
-            este canal es para ti.
+            este canal es para ti. XD
           </p>
         </div>
 
